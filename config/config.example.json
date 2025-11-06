@@ -1,0 +1,32 @@
+{
+  "session": {
+    "profile": "default"
+  },
+  "forwarding": {
+    "rateLimit": {
+      "messagesPerMinute": 240,
+      "concurrency": 4
+    },
+    "retry": {
+      "maxAttempts": 3,
+      "backoffMs": 2000
+    }
+  },
+  "filters": {
+    "ignoreOwnMessages": true,
+    "allowList": [],
+    "blockList": []
+  },
+  "groupMappings": [
+    {
+      "source": "0000000000000-1111111111@g.us",
+      "destinations": [
+        {
+          "jid": "1111111111111-2222222222@g.us",
+          "captionPrefix": "[SOURCE GROUP]",
+          "mirrorReactions": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp Multi-Group Relayer Bot</title>
+    <style>
+      :root {
+        color-scheme: dark light;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.6;
+        background: radial-gradient(circle at top, #141e30, #0e141f);
+        color: #f1f5f9;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+      }
+      .card {
+        background: rgba(15, 23, 42, 0.75);
+        border: 1px solid rgba(148, 163, 184, 0.15);
+        border-radius: 24px;
+        padding: 3rem;
+        max-width: 720px;
+        box-shadow: 0 24px 60px rgba(15, 23, 42, 0.45);
+        backdrop-filter: blur(12px);
+      }
+      h1 {
+        font-size: clamp(2rem, 4vw, 2.75rem);
+        margin-bottom: 1rem;
+        color: #38bdf8;
+      }
+      p {
+        margin-bottom: 1rem;
+        color: rgba(226, 232, 240, 0.9);
+      }
+      code {
+        display: inline-block;
+        background: rgba(14, 22, 34, 0.85);
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.5rem;
+        border: 1px solid rgba(148, 163, 184, 0.15);
+        color: #f8fafc;
+      }
+      .steps {
+        margin-top: 2rem;
+        border-top: 1px solid rgba(148, 163, 184, 0.15);
+        padding-top: 1.5rem;
+      }
+      .steps ol {
+        padding-left: 1.25rem;
+      }
+      .steps li {
+        margin-bottom: 0.75rem;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <h1>WhatsApp Multi-Group Relayer Bot</h1>
+      <p>
+        This deployment hosts project documentation for the high-availability WhatsApp relayer bot.
+        Run the Node.js service locally or within your preferred infrastructure to bridge 20+ source
+        groups to their destination counterparts in real time.
+      </p>
+      <section class="steps">
+        <h2>Quick Start</h2>
+        <ol>
+          <li>Clone the repository and install dependencies with <code>npm install</code>.</li>
+          <li>Copy <code>config/config.example.json</code> to <code>config/config.json</code> and edit
+            your group mappings.</li>
+          <li>Launch the bot using <code>npm start</code> and scan the QR code with a dedicated WhatsApp account.</li>
+          <li>Keep the process alive with PM2, systemd, or your orchestration platform of choice.</li>
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>
